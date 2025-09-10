@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grifinória - Casa da Coragem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="min-h-screen gradient-bg">
+        <!-- Header -->
+        <header class="glass-effect sticky top-0 z-50">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo-section">
+                        <div class="logo">G</div>
+                        <h1>Grifinória</h1>
+                    </div>
+                    <div class="header-actions">
+                        <span class="badge">Coragem e Ousadia</span>
+                        <button id="quiz-btn" class="btn-outline">Fazer Quiz</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Quiz Modal -->
+        <div id="quiz-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="quiz-header">
+                    <h2>Quiz da Grifinória</h2>
+                    <p>Teste seus conhecimentos sobre nossa casa!</p>
+                </div>
+                <div class="quiz-body">
+                    <div id="quiz-progress">
+                        <div class="progress-info">
+                            <span id="question-counter">Pergunta 1 de 5</span>
+                            <span id="score-display">Pontuação: 0</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div id="progress-fill"></div>
+                        </div>
+                    </div>
+                    
+                    <div id="question-container">
+                        <h3 id="question-text"></h3>
+                        <div id="options-container"></div>
+                    </div>
+
+                    <div id="quiz-actions">
+                        <button id="cancel-btn" class="btn-outline">Cancelar</button>
+                        <button id="next-btn" class="btn-primary" disabled>Próxima</button>
+                    </div>
+
+                    <div id="result-container" class="hidden">
+                        <div class="result-icon" id="result-icon"></div>
+                        <h3 id="result-title"></h3>
+                        <p id="result-text"></p>
+                        <div class="result-actions">
+                            <button id="retry-btn" class="btn-outline">Fazer Novamente</button>
+                            <button id="close-btn" class="btn-primary">Fechar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Bem-vindo à Casa da <span class="gradient-text">Coragem</span></h2>
+                    <p>A Grifinória é a casa dos corajosos, dos audaciosos e dos que não têm medo de enfrentar qualquer desafio. Aqui, a bravura não é só uma palavra - é um estilo de vida.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">Conheça Nossa História</button>
+                        <button class="btn-outline">Membros Famosos</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Características -->
+        <section class="characteristics">
+            <div class="container">
+                <h3>O que nos Define</h3>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon"></div>
+                        <h4>Coragem</h4>
+                        <p>Enfrentamos nossos medos de frente e nunca recuamos diante do perigo.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"></div>
+                        <h4>Ousadia</h4>
+                        <p>Não temos medo de arriscar quando é preciso fazer o que é certo.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"></div>
+                        <h4>Cavalheirismo</h4>
+                        <p>Defendemos os mais fracos e lutamos pela justiça sempre.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"></div>
+                        <h4>Determinação</h4>
+                        <p>Quando decidimos algo, vamos até o fim, não importa o que aconteça.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Membros Famosos -->
+        <section class="heroes">
+            <div class="heroes-overlay"></div>
+            <div class="container">
+                <h3>Nossos Heróis</h3>
+                <div class="heroes-grid">
+                    <div class="hero-card">
+                        <div class="hero-icon"></div>
+                        <h4>Harry Potter</h4>
+                        <span class="hero-subtitle">O Menino que Sobreviveu</span>
+                        <p>O bruxo mais famoso do mundo mágico, que derrotou Voldemort e salvou todos nós.</p>
+                    </div>
+                    <div class="hero-card">
+                        <div class="hero-icon"></div>
+                        <h4>Hermione Granger</h4>
+                        <span class="hero-subtitle">A Bruxa Mais Inteligente</span>
+                        <p>Provou que coragem e inteligência andam juntas, sempre salvando o dia.</p>
+                    </div>
+                    <div class="hero-card">
+                        <div class="hero-icon"></div>
+                        <h4>Ron Weasley</h4>
+                        <span class="hero-subtitle">O Amigo Leal</span>
+                        <p>Mostrou que não precisa ser perfeito pra ser um herói de verdade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curiosidades -->
+        <section class="curiosities">
+            <div class="container">
+                <h3>Curiosidades da Casa</h3>
+                <div class="curiosities-grid">
+                    <div class="curiosity-card">
+                        <div class="curiosity-header">
+                            <span class="curiosity-icon"></span>
+                            <h4>Sala Comunal</h4>
+                        </div>
+                        <p>Nossa sala comunal fica na Torre da Grifinória, com poltronas vermelhas super confortáveis e uma lareira sempre acesa. A senha muda direto, então presta atenção!</p>
+                    </div>
+                    <div class="curiosity-card">
+                        <div class="curiosity-header">
+                            <span class="curiosity-icon"></span>
+                            <h4>Cores e Símbolo</h4>
+                        </div>
+                        <p>Vermelho e dourado são nossas cores, e o leão é nosso símbolo. Representa nossa bravura e nossa força quando precisamos proteger quem amamos.</p>
+                    </div>
+                    <div class="curiosity-card">
+                        <div class="curiosity-header">
+                            <span class="curiosity-icon"></span>
+                            <h4>Diretores de Casa</h4>
+                        </div>
+                        <p>A Professora McGonagall foi nossa diretora por muito tempo, e que mulher incrível! Rígida, mas sempre nos apoiou quando precisamos.</p>
+                    </div>
+                    <div class="curiosity-card">
+                        <div class="curiosity-header">
+                            <span class="curiosity-icon"></span>
+                            <h4>Quadribol</h4>
+                        </div>
+                        <p>Nosso time de Quadribol é lendário! Harry Potter foi um dos melhores apanhadores que Hogwarts já viu, e ganhamos várias Copas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <div class="logo">G</div>
+                        <h4>Grifinória</h4>
+                    </div>
+                    <p class="footer-quote">"Pode ser que existam pessoas mais inteligentes, mais engraçadas ou mais bonitas, mas nunca encontrarão pessoas mais corajosas que um grifinório de verdade."</p>
+                    <div class="footer-badges">
+                        <span class="badge">Coragem</span>
+                        <span class="badge">Ousadia</span>
+                        <span class="badge">Cavalheirismo</span>
+                        <span class="badge">Determinação</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
